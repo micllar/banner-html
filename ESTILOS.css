@@ -1,0 +1,28 @@
+@charset "UTF-8";
+/* CSS Document */
+
+.container-fluid {
+	background: #F2E7C6;
+	color: #5F3212;
+	padding: 20px;
+	text-align: center;
+	vertical-align: baseline;
+	height: 150px;
+}
+
+.col-xl-4 {
+	border: solid #5F3212;
+	padding: 20px;
+	border-radius: 10px;
+	background:#FFE8FB;
+}
+
+.logo{
+	display: flex;
+	align-items: center;
+}
+
+.jumbotron{
+	background-color:#1D2B34;
+	color: white; 
+}
